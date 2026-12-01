@@ -12,40 +12,46 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand-link" href="./">
-        <img class="brand-logo" src="assets/logo.png" >
+        <img class="brand-logo" src="assets/logo.png" alt="Waters Estates" />
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#strategy">Strategy</a>
-        <a href="#partnership">Partnership</a>
-        <a href="#founder">Founder</a>
-        <a href="#updates">Updates</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#strategy">Strategy</a>
+          <a href="#partnership">Partnership</a>
+          <a href="#founder">Founder</a>
+        </nav>
+        <a class="btn-header-contact" href="#contact">Contact</a>
+      </div>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero -->
-    <section class="section">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Midwest real estate partnership</p>
-          <h1>Built for income. <em>Structured for the long term.</em></h1>
-          <p class="lead">
-            Waters Estates focuses on owning and operating income-producing real estate across the Midwest, with an emphasis on multifamily and self-storage.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#strategy">Explore our approach</a>
-            <a class="btn btn-secondary" href="#partnership">How the partnership works</a>
+    <!-- Dark Forest Green Hero Block -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-eyebrow">Midwest Real Estate Partnership</div>
+            <h1 class="hero-title">
+              Built for income.
+              <em>Structured for the long term.</em>
+            </h1>
+            <p class="hero-desc">
+              Waters Estates focuses on owning and operating income-producing real estate across the Midwest, with an emphasis on multifamily and self-storage.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-tan" href="#strategy">Explore our approach</a>
+              <a class="btn-outline-white" href="#partnership">How the partnership works</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              src="assets/multifamily-hero.jpg"
+              alt="Illustrative Midwest multifamily property with brick façades"
+            />
+            <div class="hero-caption">Illustrative property</div>
           </div>
         </div>
-        <figure class="media-card">
-          <img
-            src="assets/multifamily-hero.jpg"
-            alt="Illustrative Midwest multifamily property with brick façades"
-          />
-          <figcaption class="media-caption">Illustrative property</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -68,12 +74,12 @@
     </section>
 
     <!-- Strategy -->
-    <section id="strategy" class="section">
+    <section id="strategy" class="section section-alt">
       <div class="container">
-        <p class="eyebrow">Investment approach</p>
+        <div class="eyebrow">Investment approach</div>
         <h2>How Do We Accomplish That Vision?</h2>
 
-        <div class="two-col">
+        <div class="two-col" style="margin-bottom: 40px;">
           <article class="card">
             <h3>We Buy Value We Can Verify</h3>
             <p>
@@ -109,10 +115,7 @@
 
         <div class="two-col">
           <article class="card asset-card">
-            <img
-              src="assets/multifamily-hero.jpg"
-              alt="Illustrative Midwest multifamily property"
-            />
+            <img src="assets/multifamily-hero.jpg" alt="Multifamily" />
             <div class="asset-card-body">
               <h3>Multifamily</h3>
               <p>
@@ -122,10 +125,7 @@
           </article>
 
           <article class="card asset-card">
-            <img
-              src="assets/self-storage.jpg"
-              alt="Illustrative self-storage facility"
-            />
+            <img src="assets/self-storage.jpg" alt="Self-storage" />
             <div class="asset-card-body">
               <h3>Self-storage</h3>
               <p>
@@ -134,94 +134,31 @@
             </div>
           </article>
         </div>
-
-        <p class="note-small">Property images are illustrative.</p>
-
-        <div class="card" style="margin-top: 24px;">
-          <h3>What we ask before pursuing a property</h3>
-          <ul class="checklist">
-            <li>How much cash does the property generate today?</li>
-            <li>Can the property, in its current condition, sustain the income it generates today?</li>
-            <li>How much cash would still be available to distribute if occupancy fell, rents stayed flat, or operating costs rose?</li>
-            <li>What will it cost to maintain the property, fund major repairs, and build adequate reserves?</li>
-            <li>What price can the property’s cash flow support if we plan to hold through a slower market?</li>
-          </ul>
-        </div>
       </div>
     </section>
 
     <!-- Proposed Partnership Model -->
     <section id="partnership" class="section">
       <div class="container">
-        <p class="eyebrow">Proposed partnership model</p>
+        <div class="eyebrow">Proposed partnership model</div>
         <h2>Investor priority. Continued participation.</h2>
-        <p class="lead">
-          The proposed waterfall governs how available cash is shared. Investors receive the larger share during capital recovery and retain their partnership interest after reaching that milestone.
-        </p>
 
-        <div class="two-col">
+        <div class="two-col" style="margin-bottom: 40px;">
           <article class="card">
-            <p class="eyebrow">Capital recovery</p>
+            <div class="eyebrow">Capital recovery</div>
             <div class="tier-ratio">90/10</div>
-            <div class="tier-split">90% Investors &nbsp;|&nbsp; 10% Sponsor</div>
+            <div class="tier-split">90% Investors | 10% Sponsor</div>
             <p>
               Investors receive 90% of distributable operating cash flow until their cumulative qualifying distributions equal their original contribution.
             </p>
           </article>
 
           <article class="card">
-            <p class="eyebrow">Long-term income</p>
+            <div class="eyebrow">Long-term income</div>
             <div class="tier-ratio">70/30</div>
-            <div class="tier-split">70% Investors &nbsp;|&nbsp; 30% Sponsor</div>
+            <div class="tier-split">70% Investors | 30% Sponsor</div>
             <p>
               Once that milestone is reached, investors retain their partnership interest and receive 70% of distributable operating cash flow for the remainder of the holding period.
-            </p>
-          </article>
-        </div>
-
-        <div class="two-col">
-          <article class="card">
-            <h3>If a property is sold</h3>
-            <p>
-              Available net sale proceeds first go toward any outstanding contributed capital owed to investors. Remaining sale profits are split 70% to investors and 30% to the sponsor. The operating cash-flow milestone and the outstanding capital balance at sale are defined separately in the partnership documents.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>How distributable cash is calculated</h3>
-            <p>
-              Property expenses and allowances for capital expenditures come first, followed by the proposed 10% reserve allocation. The remaining available operating cash is subject to the applicable split. Distributions and capital recovery are uncertain, and any final terms would be set out in definitive documents.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Ownership Model -->
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">The ownership model</p>
-        <h2>Why we build to hold</h2>
-
-        <div class="three-col">
-          <article class="card">
-            <h3>Room to operate</h3>
-            <p>
-              We intend to hold properties without a preset sale date. That gives us time to manage vacancies and reinvest in the property, with the potential to benefit from rent growth and appreciation.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>One team accountable</h3>
-            <p>
-              Waters Estates oversees acquisitions, budgets, property management, vendor coordination, and investor reporting. Investors participate without managing the property day to day.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Shared long-term interests</h3>
-            <p>
-              The sponsor earns a share of distributable cash, with the larger sponsor share beginning after investors reach the capital-recovery milestone.
             </p>
           </article>
         </div>
@@ -229,30 +166,18 @@
     </section>
 
     <!-- Founder -->
-    <section id="founder" class="section">
+    <section id="founder" class="section section-alt">
       <div class="container founder-grid">
+        <img class="founder-photo" src="assets/reece-waters.jpg" alt="Reece Waters" />
         <div>
-          <img
-            class="founder-photo"
-            src="assets/reece-waters.jpg"
-            alt="Reece Waters"
-          />
-        </div>
-        <div>
-          <p class="eyebrow">Founder</p>
+          <div class="eyebrow">Founder</div>
           <h2>Reece Waters</h2>
           <p>
             Reece Waters founded Waters Estates to build a real estate company focused on long-term ownership across the Midwest. His background in banking and his studies in finance and economics inform how he evaluates multifamily and self-storage properties. He starts with a practical question: what does the property earn today, and what will it cost to own well over time?
           </p>
           <p>
-            Waters starts with the rent roll and historical operating statements. He compares scheduled rent with actual collections, reviews occupancy and lease expirations, and examines the expenses that can change after a purchase, including taxes, insurance, and maintenance. He then accounts for capital expenditures and reserves to estimate how much cash the property could actually distribute.
+            Waters starts with the rent roll and historical operating statements. He compares scheduled rent with actual collections, reviews occupancy and lease expirations, and examines the expenses that can change after a purchase, including taxes, insurance, and maintenance.
           </p>
-          <p>
-            Before moving forward, he tests how the deal would hold up if vacancies rise, expenses run higher, or rents stay flat. He makes those assumptions explicit so investors can see what drives the numbers, what could change them, and where the deal stops making sense.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Contact Reece</a>
-          </div>
         </div>
       </div>
     </section>
@@ -261,8 +186,7 @@
   <footer id="contact" class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div id="updates">
-          <p class="eyebrow">From Waters Estates</p>
+        <div>
           <h2>Company updates</h2>
           <p>Follow Waters Estates on Facebook</p>
         </div>
@@ -272,14 +196,13 @@
           <p><a href="tel:5738364990">573.836.4990</a></p>
         </div>
       </div>
-
       <div class="footer-bottom">
         <div class="footer-bar">
           <span>© 2026 Waters Estates LLC</span>
-          <a href="#top">Back to top</a>
+          <a href="#top" style="color: #ffffff;">Back to top</a>
         </div>
-        <p class="disclaimer">
-          This site provides company information and describes a proposed partnership model for discussion. No offering is currently open. Nothing on this site constitutes an offer to sell or a solicitation to buy securities. Real estate investing involves risk, including loss of capital. Distributions, appreciation, and capital recovery are not guaranteed.
+        <p>
+          This site provides company information and describes a proposed partnership model for discussion. No offering is currently open. Nothing on this site constitutes an offer to sell or a solicitation to buy securities.
         </p>
       </div>
     </div>

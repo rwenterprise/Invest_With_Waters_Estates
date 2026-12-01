@@ -30,7 +30,7 @@ html {
 body {
   margin: 0;
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  line-height: 1.6;
+  line-height: 1.65;
   color: var(--text-dark);
   background: var(--bg-light);
 }
@@ -68,7 +68,7 @@ a {
   padding: 0 40px;
 }
 
-/* Navigation Header */
+/* Header & Navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -109,7 +109,7 @@ a {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
 }
 
 .nav-links a {
@@ -119,8 +119,9 @@ a {
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
-  color: #4b5563;
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--gold-accent);
 }
 
 .btn-header-contact {
@@ -149,7 +150,7 @@ a {
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  min-height: calc(100vh - 92px);
+  min-height: 540px;
 }
 
 .hero-content {
@@ -181,10 +182,10 @@ a {
 
 .hero-title {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-size: clamp(2.8rem, 4.5vw, 4.2rem);
   font-weight: 600;
-  line-height: 1.1;
-  margin: 0 0 32px;
+  line-height: 1.12;
+  margin: 0 0 28px;
   color: #ffffff;
 }
 
@@ -199,16 +200,18 @@ a {
   line-height: 1.65;
   color: #d1d5db;
   max-width: 520px;
-  margin-bottom: 40px;
+  margin-bottom: 36px;
 }
 
 .hero-actions {
   display: flex;
   align-items: center;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 .btn-tan {
+  display: inline-block;
   padding: 14px 28px;
   background: var(--btn-tan);
   color: #12211c;
@@ -224,6 +227,7 @@ a {
 }
 
 .btn-outline-white {
+  display: inline-block;
   padding: 14px 28px;
   background: transparent;
   color: #ffffff;
@@ -243,6 +247,7 @@ a {
   position: relative;
   width: 100%;
   height: 100%;
+  min-height: 380px;
 }
 
 .hero-media img {
@@ -263,15 +268,20 @@ a {
   font-size: 0.75rem;
 }
 
-/* Sections */
+/* Sections & Typography */
 .section {
-  padding: 100px 0;
+  padding: 88px 0;
   border-bottom: 1px solid var(--border-light);
   background: #ffffff;
 }
 
 .section-alt {
   background: var(--bg-light);
+}
+
+.section-dark {
+  background: var(--bg-dark);
+  color: #ffffff;
 }
 
 .eyebrow {
@@ -283,6 +293,10 @@ a {
   margin-bottom: 12px;
 }
 
+.section-dark .eyebrow {
+  color: var(--muted-dark);
+}
+
 h2 {
   font-family: 'Playfair Display', Georgia, serif;
   font-size: clamp(2.2rem, 3.5vw, 3rem);
@@ -292,15 +306,19 @@ h2 {
   margin-bottom: 24px;
 }
 
+.section-dark h2 {
+  color: #ffffff;
+}
+
 h3 {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 600;
   margin-top: 0;
   margin-bottom: 12px;
 }
 
-/* Grid & Cards */
+/* Grids & Cards */
 .two-col {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -375,7 +393,7 @@ h3 {
   margin-bottom: 16px;
 }
 
-/* Matched-Background Rectangular Seal Feature Card */
+/* Matched-Background Seal Card */
 .seal-card {
   background: var(--seal-bg);
   color: var(--text-dark);
@@ -406,7 +424,6 @@ h3 {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  border-radius: 0;
 }
 
 .seal-card h3 {
@@ -419,6 +436,36 @@ h3 {
   margin: 0;
   max-width: 36ch;
   font-size: 0.95rem;
+}
+
+/* FAQ Accordion List */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.faq-item {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+}
+
+.faq-question {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.faq-answer {
+  margin: 0;
+  color: var(--muted-light);
+  font-size: 1.02rem;
+  line-height: 1.65;
 }
 
 /* Founder Section */
@@ -460,7 +507,35 @@ h3 {
   border-color: #9ca3af;
 }
 
-/* Footer Section */
+/* Photo Gallery Strip */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.gallery-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background: #ffffff;
+}
+
+.gallery-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.gallery-caption {
+  padding: 14px 18px;
+  font-size: 0.88rem;
+  color: var(--muted-light);
+  font-weight: 500;
+}
+
+/* Footer */
 .site-footer {
   background: var(--bg-dark);
   color: #e5e7eb;
@@ -513,7 +588,8 @@ h3 {
   .two-col,
   .three-col,
   .founder-grid,
-  .footer-grid {
+  .footer-grid,
+  .photo-gallery {
     grid-template-columns: 1fr;
   }
 

@@ -319,6 +319,22 @@ h3 {
   padding: 36px;
 }
 
+.card-green {
+  background: var(--bg-dark);
+  color: #ffffff;
+  border: 1px solid var(--bg-dark);
+  border-radius: var(--radius);
+  padding: 36px;
+}
+
+.card-green h3 {
+  color: #ffffff;
+}
+
+.card-green p {
+  color: #e5e7eb;
+}
+
 .asset-card {
   padding: 0;
   overflow: hidden;
@@ -358,11 +374,11 @@ h3 {
   margin-bottom: 16px;
 }
 
-/* Seal Feature Card */
+/* White Box Seal Feature Card (Rectangular / No Circle) */
 .seal-card {
-  background: var(--bg-dark);
-  color: #ffffff;
-  border: 1px solid rgba(222, 195, 166, 0.35);
+  background: #ffffff;
+  color: var(--text-dark);
+  border: 1px solid var(--border-light);
   border-radius: var(--radius);
   padding: 36px;
   display: flex;
@@ -373,35 +389,34 @@ h3 {
 }
 
 .seal-frame {
-  width: 170px;
-  height: 170px;
-  padding: 14px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(222, 195, 166, 0.55);
+  width: 180px;
+  height: 140px;
+  padding: 12px;
+  border-radius: var(--radius);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 20px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
 }
 
 .seal-img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  border-radius: 50%;
+  border-radius: 0;
 }
 
 .seal-card h3 {
-  color: #ffffff;
+  color: var(--text-dark);
   margin-bottom: 8px;
 }
 
 .seal-card p {
-  color: #d1d5db;
+  color: var(--muted-light);
   margin: 0;
-  max-width: 34ch;
+  max-width: 36ch;
   font-size: 0.95rem;
 }
 

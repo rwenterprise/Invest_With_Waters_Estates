@@ -5,6 +5,7 @@
   --bg-light: #f8faf8;
   --surface: #ffffff;
   --surface-alt: #eff2ef;
+  --seal-bg: #f3f3f1;
   --text-dark: #111827;
   --text-light: #ffffff;
   --muted-dark: #9ca3af;
@@ -374,9 +375,9 @@ h3 {
   margin-bottom: 16px;
 }
 
-/* White Box Seal Feature Card (Rectangular / No Circle) */
+/* Matched-Background Rectangular Seal Feature Card */
 .seal-card {
-  background: #ffffff;
+  background: var(--seal-bg);
   color: var(--text-dark);
   border: 1px solid var(--border-light);
   border-radius: var(--radius);
@@ -389,16 +390,16 @@ h3 {
 }
 
 .seal-frame {
-  width: 180px;
-  height: 140px;
-  padding: 12px;
+  width: 220px;
+  height: 132px;
+  padding: 8px;
   border-radius: var(--radius);
-  background: #ffffff;
-  border: 1px solid var(--border-light);
+  background: var(--seal-bg);
+  border: none;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .seal-img {

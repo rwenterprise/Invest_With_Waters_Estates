@@ -12,7 +12,7 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand-link" href="./">
-        <img class="brand-logo" src="assets/images/logo.png" alt="Waters Estates" />
+        <img class="brand-logo" src="assets/logo.png" alt="Waters Estates" />
         <span>Waters Estates</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
@@ -42,7 +42,7 @@
         </div>
         <figure class="media-card">
           <img
-            src="assets/images/multifamily-hero.jpg"
+            src="assets/multifamily-hero.jpg"
             alt="Illustrative Midwest multifamily property with brick façades"
           />
           <figcaption class="media-caption">Illustrative property</figcaption>
@@ -111,7 +111,7 @@
         <div class="two-col">
           <article class="card asset-card">
             <img
-              src="assets/images/multifamily-hero.jpg"
+              src="assets/multifamily-hero.jpg"
               alt="Illustrative Midwest multifamily property"
             />
             <div class="asset-card-body">
@@ -124,7 +124,7 @@
 
           <article class="card asset-card">
             <img
-              src="assets/images/self-storage.jpg"
+              src="assets/self-storage.jpg"
               alt="Illustrative self-storage facility"
             />
             <div class="asset-card-body">
@@ -235,7 +235,7 @@
         <div>
           <img
             class="founder-photo"
-            src="assets/images/reece-waters.jpg"
+            src="assets/reece-waters.jpg"
             alt="Reece Waters"
           />
         </div>
